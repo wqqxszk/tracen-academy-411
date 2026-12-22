@@ -10,7 +10,7 @@ Blender 4.5 LTS · Cycles · 离线生成
 
 ## 下载
 
-前往 [Releases · v4.11](../../releases/tag/v4.11) 获取：
+前往 [Releases · v4.11](https://github.com/wqqxszk/tracen-academy-411/releases/tag/v4.11) 获取：
 
 - `Tracen-411-Windows.zip` — 4.11 Windows 本地生成包
 - `Tracen-Campus-411.blend` — 已生成好的 4.11 工程，约 333 MiB
