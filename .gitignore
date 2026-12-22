@@ -1,0 +1,8 @@
+# Generated locally by Build-411.py
+release/
+renders/
+*.blend1
+
+# Local build and inspection logs
+build.log
+build_generation.log

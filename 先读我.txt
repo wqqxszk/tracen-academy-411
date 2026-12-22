@@ -1,0 +1,5 @@
+﻿特雷森学院 4.11　Windows 本地生成包
+请先完整解压到可写文件夹。保留 Data 和所有脚本。
+电脑已安装 Blender 4.5 LTS 时，可双击 Build-Windows.cmd。等待运行结束，在 release 目录用 Blender 打开 Tracen-Campus-411.blend。
+如果找不到 Blender，请把 4.5 LTS 的 blender.exe 拖到 Build-Windows.cmd 上。也可以按「使用说明.txt」在 Blender 中运行 Build-411.py。
+已有 .blend 时可以直接用 Blender 打开，不用运行任何脚本。F12 渲染。Compare.html 用来离线看渲染对照。
