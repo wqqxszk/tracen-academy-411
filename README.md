@@ -16,6 +16,8 @@ Blender 4.5 LTS · Cycles · 离线生成
 - `Tracen-Campus-411.blend` — 已生成好的 4.11 工程，约 333 MiB
 - `Tracen-411-Exterior-Showcase.zip` — 10 张 1080p 外景图、60 秒展示视频和对比图
 
+Release 附件还包含 `SHA256SUMS.txt`，可用于校验上述三个文件。
+
 > `.blend` 体积超过 GitHub 普通文件限制，因此作为 Release 附件发布，不直接提交到 Git 历史。
 
 ## 快速开始
